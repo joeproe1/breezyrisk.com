@@ -2,7 +2,7 @@
 layout: post
 published: true
 title: "The AI Claims Already on Your Book"
-description: "AI liability exclusions block a product that barely exists. The exposure carriers already carry -- in professional liability, E&O, D&O, EPL, or cyber -- is the one nobody has priced."
+description: "AI exclusions are being written into casualty policies faster than courts can test them. The claims are already arriving -- as malpractice, E&O, and EPL losses that never mention AI."
 date: 2026-11-25
 author: Joerg Proeve
 category: "AI & Emerging Risks"
