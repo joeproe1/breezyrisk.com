@@ -60,7 +60,7 @@ None of these claims wait for a new insurance product. They are already arriving
 
 Allianz Commercial's [report on AI losses](https://commercial.allianz.com/news-and-insights/reports/artificial-intelligence.html) in November called it the "tip of the iceberg": AI claims are frequently underreported and recorded under traditional casualty categories without the AI element being flagged. In legal malpractice specifically, over half of insurers surveyed by EPIC earlier this year reported AI claims increasing -- the first time the survey has shown that. Based on current claims data alone, AI wouldn't rank in the top 20 loss drivers. But that says more about the labels than about the losses. Few, if any, carriers have AI-specific claims coding in their systems. And the claims are about to grow rapidly.
 
-The carriers excluding standalone AI liability are not safe -- they are excluding a product that barely exists. The exposure they already carry is the one nobody has priced.
+The carriers excluding standalone AI liability are not safe -- they are writing exclusions no court has tested. The exposure they already carry is the one nobody has priced.
 
 ## Where measurement pressure comes from
 
