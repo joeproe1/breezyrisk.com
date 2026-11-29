@@ -130,7 +130,7 @@ That chain needs three things the market doesn't have.
 
 Three of the four approaches start from the front end - certify, monitor, or assess the AI, then wait for loss data to validate. MGAs that are pricing from external loss data have a head start: they are testing models against existing events, not waiting for their own policy years to develop.
 
-But every company that writes coverage is generating underwriting data paired with claims data. The MGAs writing AI liability policies today, even at low premium volumes, are sitting on a valuable dataset, assuming they retain access to the claims data that is generated on their capacity partners' paper. They just need enough policy years for the data to mean something. The clock is already running.
+But every company that writes coverage is generating underwriting data paired with claims data. The MGAs writing AI liability policies today, even at low premium volumes, are sitting on a valuable dataset, assuming they retain access to the claims data that is generated on their capacity partners' paper. They just need enough policy years for the data to mean something. The clock is already running. The [AI Liability Score](https://score.breezyrisk.com) takes a parallel approach -- scoring public companies on AI liability exposure from external signals, without requiring internal access or policyholder cooperation.
 
 ## What forces the standard
 
