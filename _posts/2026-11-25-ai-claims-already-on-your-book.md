@@ -118,7 +118,7 @@ I'd group these signals into five dimensions:
 </div>
 </div>
 
-Each signal on its own is incomplete. But I believe the combination differentiates companies enough on the dimension that matters: AI exposure relative to governance.
+Each signal on its own is incomplete. But I believe the combination differentiates companies enough on the dimension that matters: AI exposure relative to governance. The [AI Liability Score](https://score.breezyrisk.com) applies this five-dimension framework across publicly traded US companies.
 
 ## What remains unproven
 
