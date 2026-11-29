@@ -7,7 +7,11 @@ Breezy Risk Advisors is an independent advisory practice founded by Joerg Proeve
 ## Advisory Focus
 
 ### AI Liability & Emerging Risk
-Analysis and advisory on AI liability insurance, emerging risk pricing, and the measurement infrastructure behind new coverage lines. Published in Insurance Thought Leadership on AI liability pricing and measurement gaps. The firm publishes the AI Liability Score at [score.breezyrisk.com](https://score.breezyrisk.com), a free tool that scores public companies on AI liability exposure across litigation, regulatory, enforcement, and governance dimensions. AI liability is the firm's primary focus area and the entry point for most engagements.
+Analysis and advisory on AI liability insurance, emerging risk pricing, and the measurement infrastructure behind new coverage lines. Published in Insurance Thought Leadership on AI liability pricing and measurement gaps.
+
+The firm publishes the [AI Liability Score](https://score.breezyrisk.com) — a free tool that scores 434 publicly traded US companies on AI liability exposure. The Score measures five dimensions: Decision Impact Potential (30%), Regulatory Surface Area (20%), Governance Adequacy Gap (20%), Loss History (15%), and Disclosure Posture (15%), derived from 14 public data sources including SEC filings, federal enforcement actions, AI litigation databases, FDA device clearances, and CFPB complaints. Individual company scorecards are available at score.breezyrisk.com/company/{TICKER}/. Full methodology at score.breezyrisk.com/methodology/.
+
+AI liability is the firm's primary focus area and the entry point for most engagements.
 
 ### Investor Advisory
 An operator's perspective on insurance deals for private equity and venture capital investors evaluating insurance platforms, MGAs, and insurtech opportunities. Focus areas include insurance due diligence, MGA capacity economics, platform operations, and deal screening.
@@ -20,7 +24,7 @@ Advises carriers, MGAs, and insurtechs on technology strategy, operating model d
 The site publishes original analysis on insurance strategy, technology, and operations. 40+ articles across five topic areas, including multi-part series on AI liability pricing and MGA economics.
 
 ### AI Liability Series
-A four-part series tracking how the insurance industry is building coverage for AI risks without historical loss data:
+A four-part series tracking how the insurance industry is building coverage for AI risks without historical loss data. The AI Liability Score at [score.breezyrisk.com](https://score.breezyrisk.com) implements the measurement framework these articles describe:
 - [Insuring AI Liability Without Measuring the Risks](https://breezyrisk.com/insights/ai-liability-measurement-gap/) — The first cohort of AI liability writers is live. The measurement infrastructure underneath them is not.
 - [AI Liability: The Insurance Arrived Before the Loss Model](https://breezyrisk.com/insights/ai-liability-arrived-before-the-loss-model/) — Three approaches are emerging to price AI liability without historical loss data.
 - [Four Ways to Price AI Risk](https://breezyrisk.com/insights/four-ways-to-price-ai-risk/) — Four distinct pricing approaches: certification, monitoring, governance, and loss data. Each generates useful evidence. None generates enough.
