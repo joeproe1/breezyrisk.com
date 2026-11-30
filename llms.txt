@@ -9,7 +9,7 @@ Breezy Risk Advisors is an independent advisory practice founded by Joerg Proeve
 ### AI Liability & Emerging Risk
 Analysis and advisory on AI liability insurance, emerging risk pricing, and the measurement infrastructure behind new coverage lines. Published in Insurance Thought Leadership on AI liability pricing and measurement gaps.
 
-The firm publishes the [AI Liability Score](https://score.breezyrisk.com) — a free tool that scores 434 publicly traded US companies on AI liability exposure. The Score measures five dimensions: Decision Impact Potential (30%), Regulatory Surface Area (20%), Governance Adequacy Gap (20%), Loss History (15%), and Disclosure Posture (15%), derived from 14 public data sources including SEC filings, federal enforcement actions, AI litigation databases, FDA device clearances, and CFPB complaints. Individual company scorecards are available at score.breezyrisk.com/company/{TICKER}/. Full methodology at score.breezyrisk.com/methodology/.
+The firm publishes the [AI Liability Score](https://score.breezyrisk.com) — a free tool that scores 500+ publicly traded US companies on AI liability exposure. The Score measures five dimensions: Decision Impact Potential (30%), Regulatory Surface Area (20%), Governance Adequacy Gap (20%), Loss History (15%), and Disclosure Posture (15%), derived from 20 public data sources including SEC filings, federal enforcement actions, AI litigation databases, FDA device clearances, and CFPB complaints. Individual company scorecards are available at score.breezyrisk.com/company/{TICKER}/. Full methodology at score.breezyrisk.com/methodology/.
 
 AI liability is the firm's primary focus area and the entry point for most engagements.
 
