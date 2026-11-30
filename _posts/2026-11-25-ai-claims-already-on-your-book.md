@@ -98,15 +98,15 @@ I'd group these signals into five dimensions:
 <div style="display: flex; align-items: flex-start; gap: 16px; padding: 16px 20px; background: rgba(0,212,170,0.05); border-left: 4px solid #00D4AA; border-radius: 0 8px 8px 0;">
 <div style="font-size: 22px; font-weight: 700; color: #00D4AA; min-width: 28px;">3</div>
 <div>
-<div style="font-size: 15px; font-weight: 600; color: #0A2540; margin-bottom: 4px;">Loss History</div>
-<div style="font-size: 14px; color: #6B7B8D; line-height: 1.5;">What does the loss history show?</div>
+<div style="font-size: 15px; font-weight: 600; color: #0A2540; margin-bottom: 4px;">Governance Gap</div>
+<div style="font-size: 14px; color: #6B7B8D; line-height: 1.5;">How does the company's AI governance compare to its exposure level?</div>
 </div>
 </div>
 <div style="display: flex; align-items: flex-start; gap: 16px; padding: 16px 20px; background: rgba(0,212,170,0.05); border-left: 4px solid #00D4AA; border-radius: 0 8px 8px 0;">
 <div style="font-size: 22px; font-weight: 700; color: #00D4AA; min-width: 28px;">4</div>
 <div>
-<div style="font-size: 15px; font-weight: 600; color: #0A2540; margin-bottom: 4px;">Governance Gap</div>
-<div style="font-size: 14px; color: #6B7B8D; line-height: 1.5;">How does the company's AI governance compare to its exposure level?</div>
+<div style="font-size: 15px; font-weight: 600; color: #0A2540; margin-bottom: 4px;">Loss History</div>
+<div style="font-size: 14px; color: #6B7B8D; line-height: 1.5;">What does the loss history show?</div>
 </div>
 </div>
 <div style="display: flex; align-items: flex-start; gap: 16px; padding: 16px 20px; background: rgba(0,212,170,0.05); border-left: 4px solid #00D4AA; border-radius: 0 8px 8px 0;">
@@ -126,7 +126,7 @@ My hypothesis is that external signals can identify AI exposure and governance g
 
 Yet casualty carriers already have most of this data sitting in their claims files. What they lack is a framework for identifying which claims involve AI-augmented decisions and measuring the increment. The search terms exist -- algorithmic, automated decision, AI-assisted screening, model output -- but the query isn't being run, at least not systematically.
 
-The insurance industry has solved similar problems before. Asbestos liability was embedded in decades of general liability policies before anyone built a framework to identify and reserve for it. Natural catastrophe modeling firms built the foundation for property pricing by pooling loss data no single carrier would share on its own. The firm that builds the first credible link between observable AI risk signals and actual loss experience will set the pricing reference. And the reinsurer asking the question will determine how fast this happens.
+The insurance industry has solved similar problems before. Asbestos liability was embedded for decades in general liability policies before anyone built a framework to identify and reserve for it. Natural catastrophe modeling firms built the foundation for property pricing by pooling loss data no single carrier would share on its own. The firm that builds the first credible link between observable AI risk signals and actual loss experience will set the pricing reference. And the reinsurer asking the question will determine how fast this happens.
 
 ---
 
