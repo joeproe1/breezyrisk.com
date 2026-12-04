@@ -68,6 +68,25 @@ nav {
     }
 }
 
+// Score tool pill (next to AI Liability nav link)
+.nav-score-pill {
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    color: #00D4AA !important;
+    border: 1px solid rgba(0, 212, 170, 0.4);
+    border-radius: 10px;
+    padding: 2px 8px;
+    margin-right: 20px;
+    vertical-align: 1px;
+    transition: all 0.2s;
+
+    &:hover {
+        background: rgba(0, 212, 170, 0.08);
+        color: #00D4AA !important;
+        border-color: #00D4AA;
+    }
+}
+
 // Mobile/Desktop label toggle
 .mobile-label {
     display: none;
@@ -138,6 +157,13 @@ nav {
 
         a {
             font-size: 18px;
+        }
+
+        .nav-score-pill {
+            font-size: 12px !important;
+            display: inline-block;
+            margin-left: 8px;
+            margin-top: 0;
         }
     }
 

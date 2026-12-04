@@ -1,0 +1,179 @@
+---
+layout: page
+title: "AI Liability Advisory | Breezy Risk Advisors"
+description: "Advisory for carriers, MGAs, and investors navigating AI liability insurance. Risk assessment, governance evaluation, and insurability framework design."
+permalink: /ai-liability/
+image: /assets/images/Blog-AI-Liability-Risk-Score.webp
+---
+
+<!-- BreadcrumbList Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "{{ '/' | absolute_url }}"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "AI Liability Advisory",
+      "item": "{{ '/ai-liability/' | absolute_url }}"
+    }
+  ]
+}
+</script>
+
+<style>
+.page-content { padding-top: 0 !important; padding-bottom: 0 !important; }
+.ail-hero { padding: 140px 0 56px; background: #0A2540; text-align: center; }
+.ail-hero h1 { color: #fff; font-size: 48px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 14px; }
+.ail-hero .subtitle { color: rgba(255,255,255,0.7); font-size: 18px; max-width: 640px; margin: 0 auto; line-height: 1.7; }
+.ail-section { padding: 56px 0 120px; }
+.ail-content { max-width: 960px; margin: 0 auto; }
+.ail-section h2 { font-size: 28px; margin-top: 48px; margin-bottom: 20px; color: var(--primary); }
+.ail-section h2:first-of-type { margin-top: 0; }
+.ail-section p { font-size: 18px; line-height: 1.8; color: #5A7184; margin-bottom: 20px; }
+.ail-section a:not(.btn) { color: #00D4AA; font-weight: 600; }
+.ail-section a:hover { text-decoration: underline; }
+
+.layer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 20px;
+}
+.layer-card {
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-left: 4px solid #00D4AA;
+    border-radius: 0 12px 12px 0;
+    padding: 28px 28px 24px;
+}
+.layer-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0 0 12px;
+}
+.layer-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #5A7184;
+    margin: 0 0 10px;
+}
+.layer-card p:last-child { margin-bottom: 0; }
+.layer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.layer-list li {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #5A7184;
+    padding: 3px 0 3px 16px;
+    position: relative;
+}
+.layer-list li::before {
+    content: "\2022";
+    position: absolute;
+    left: 0;
+    color: #00D4AA;
+    font-weight: 700;
+}
+.layer-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #00D4AA;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.proof-list { list-style: none; padding: 0; margin: 0 0 20px 0; }
+.proof-list li {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #5A7184;
+    padding: 6px 0 6px 20px;
+    position: relative;
+}
+.proof-list li::before {
+    content: "\2022";
+    position: absolute;
+    left: 0;
+    color: #00D4AA;
+    font-weight: 700;
+}
+.proof-list li a { color: #00D4AA; font-weight: 600; }
+
+.ail-cta { background: #0A2540; padding: 40px 40px; border-radius: 12px; text-align: center; margin: 60px auto 0; max-width: 880px; }
+.ail-cta h2 { font-size: 30px; color: #FFFFFF; margin-bottom: 12px; max-width: 780px; margin-left: auto; margin-right: auto; }
+.ail-section .ail-cta p { font-size: 16px; color: rgba(255,255,255,0.85); margin-bottom: 20px; line-height: 1.6; max-width: 640px; margin-left: auto; margin-right: auto; }
+
+@media (max-width: 968px) {
+    .layer-grid { grid-template-columns: 1fr; }
+    .ail-hero { padding: 100px 0 36px; }
+    .ail-section { padding-top: 40px; padding-bottom: 80px; }
+    .ail-hero h1 { font-size: 36px; }
+    .ail-cta { padding: 40px 24px; }
+    .ail-cta h2 { font-size: 28px; }
+}
+@media (max-width: 768px) {
+    .ail-hero h1 { font-size: 32px; }
+    .ail-section h2 { font-size: 24px; }
+    .ail-cta h2 { font-size: 24px; }
+}
+</style>
+
+<section class="ail-hero">
+    <div class="container">
+        <h1>AI Liability Advisory</h1>
+    </div>
+</section>
+
+<section class="ail-section">
+    <div class="container">
+        <div class="ail-content">
+
+            <p>AI liability insurance is already being sold. But the measurement tools, governance standards, and loss models that carriers normally use to price risks haven't caught up.</p>
+            <p>AI-related claims are already showing up in existing casualty books where they aren't being tracked or priced for. I work with carriers, MGAs, reinsurers, and investors navigating that gap.</p>
+
+            <div class="layer-grid">
+            <div class="layer-card">
+                <span class="layer-label">Risk Assessment</span>
+                <h3>Which companies have AI liability exposure?</h3>
+                <p>The <a href="https://score.breezyrisk.com" target="_blank" rel="noopener">AI Liability Score</a> measures exposure across 600+ US-listed companies, scored on five dimensions from 27 public data sources. The model scores the gap between how much AI a company deploys in consequential decisions and how much governance exists around it.</p>
+                <ul class="layer-list">
+                    <li>Carriers: market segmentation and portfolio screening</li>
+                    <li>Reinsurers: accumulation analysis</li>
+                </ul>
+            </div>
+
+            <div class="layer-card">
+                <span class="layer-label">Governance Evaluation</span>
+                <h3>Can you demonstrate sound AI governance?</h3>
+                <p>Cyber insurance had to define what "good" security looked like before carriers could underwrite it. AI liability is at that same inflection point.</p>
+                <ul class="layer-list">
+                    <li>Carriers: design the AI governance questions your underwriting should ask</li>
+                    <li>Enterprises: build the governance posture that makes you insurable</li>
+                </ul>
+            </div>
+            </div>
+
+            <div class="ail-cta">
+                <h2>Working on AI Liability?</h2>
+                <p>Whether you're building a product, pricing the risk, or evaluating the market.</p>
+                <a href="{{ '/contact/' | relative_url }}" class="btn btn-accent">Get in Touch &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+</section>
