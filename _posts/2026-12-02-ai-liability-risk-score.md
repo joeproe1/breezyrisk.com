@@ -2,7 +2,7 @@
 layout: post
 published: true
 title: "Scoring AI Liability Risk"
-description: "A scoring prototype across 500+ US-listed companies, built from two dozen public data sources to measure the gap between AI exposure and governance."
+description: "A scoring prototype across 600+ US-listed companies, built from 27 public data sources to measure the gap between AI exposure and governance."
 date: 2026-12-02
 author: Joerg Proeve
 category: "AI & Emerging Risks"
@@ -10,12 +10,12 @@ tags: [ai-liability]
 read_time: "6 min read"
 permalink: /insights/ai-liability-risk-score/
 image: /assets/images/Blog-AI-Liability-Risk-Score.webp
-image_alt: "AI liability risk scoring across 500+ US-listed companies"
+image_alt: "AI liability risk scoring across 600+ US-listed companies"
 ---
 
 Over the past few months, I've been working through a single question from different angles: can AI liability risk be measured from public data? The evidence seemed to exist in SEC filings, court records, enforcement databases, state legislative data. The question was whether assembling those signals into a scoring framework would actually differentiate companies on the dimension that matters for underwriting -- AI exposure relative to governance.
 
-I built a prototype to find out. It covers 500+ US-listed companies across 15 industries, draws on two dozen public data sources, and scores each company on five dimensions of AI liability exposure.
+I built a prototype to find out. It covers 607 US-listed companies across 15 industries, draws on 27 public data sources, and scores each company on five dimensions of AI liability exposure.
 
 One design choice matters more than the rest. The model measures companies that *deploy* AI in consequential decisions -- lending, underwriting, prior authorization, hiring -- not companies that build foundation models. The liability exposure comes from the regulatory environment around those decisions and whether governance of AI-assisted decision-making exists at all.
 
@@ -52,7 +52,7 @@ Decision Impact carries the most weight. Governance Gap and Disclosure Posture b
 
 ## How it works
 
-Data sources group into five categories: SEC filings, court and litigation records, enforcement and regulatory databases covering 12+ agency types, industry-specific sources like the FDA device registry and CFPB complaints, and public intelligence including patents, news detection, and state AI legislation.
+Data sources group into five categories: SEC filings, court and litigation records, enforcement and regulatory databases covering 15 agency types, industry-specific sources like the FDA device registry and CFPB complaints, and public intelligence including patents, news detection, and state AI legislation.
 
 Most AI-adjacent cases are filed under ERISA, ECOA, or state insurance codes, not labeled as "AI lawsuits." The model matches by defendant and fact pattern, not case caption.
 
@@ -173,7 +173,7 @@ The cross-industry averages hide the more important finding. Within-industry var
 
 Financial services spans 50 points. Healthcare spans 44. Professional services spans 37. Drop to the control industries and the picture compresses: consumer goods spans 8 points, agriculture 6, environmental services 5. The regulated industries produce extreme variation because the differentiating inputs (enforcement history, governance indicators, litigation) are unevenly distributed. In the control industries, those inputs barely exist.
 
-**Tier distribution.** Among 584 non-provisional companies: 2 Critical (above 70), 66 High, 322 Elevated, 192 Moderate, 2 Low. 88% land in the two middle tiers.
+**Tier distribution.** Among 589 non-provisional companies: 2 Critical (above 70), 66 High, 322 Elevated, 194 Moderate, 2 Low. 88% land in the two middle tiers.
 
 **Loss history.** 92% of companies have at least one loss history signal. The public record is denser than the market assumes, particularly when you combine federal court dockets, enforcement databases, FDA adverse events, and consumer complaint data.
 
@@ -203,7 +203,7 @@ The model does not predict the frequency or severity of insured losses. It ident
 
 ## Where this could go next
 
-After the 2020-21 ransomware wave, reinsurers tightened treaty conditions for cyber and started requiring external risk scores. That pressure created the market for BitSight and SecurityScorecard almost overnight. That scores gave carriers an easy way to measure cyber risk in policies they were already writing.
+After the 2020-21 ransomware wave, reinsurers tightened treaty conditions for cyber and started requiring external risk scores. That pressure created the market for BitSight and SecurityScorecard almost overnight. Those scores gave carriers an easy way to measure cyber risk in policies they were already writing.
 
 AI liability could follow the same path. When reinsurers start asking what share of a carrier's casualty book involves AI-augmented decisions -- and that question becomes a treaty condition -- carriers need a measurement framework.
 
