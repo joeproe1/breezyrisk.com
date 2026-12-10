@@ -201,4 +201,4 @@ Individual scorecards at [score.breezyrisk.com](https://score.breezyrisk.com).
 
 ---
 
-<p style="font-size: 14px; color: #6B7B8D; line-height: 1.6;"><strong style="color: #0A2540;">AI Liability Series</strong><br>Previous: <a href="/insights/ai-claims-already-on-your-book/">The AI Claims Already on Your Book</a> -- the exposure is already in existing casualty books, arriving through traditional policy lines.</p>
+<p style="font-size: 14px; color: #6B7B8D; line-height: 1.6;"><strong style="color: #0A2540;">AI Liability Series</strong><br>Previous: <a href="/insights/ai-claims-already-on-your-book/">The AI Claims Already on Your Book</a> -- the exposure is already in existing casualty books, arriving through traditional policy lines.<br>Next: <a href="/insights/what-ai-liability-scores-reveal/">What 606 AI Liability Scores Reveal</a> -- the patterns in the data, and what they mean for carriers writing casualty today.</p>

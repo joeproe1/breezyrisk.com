@@ -24,11 +24,13 @@ Advises carriers, MGAs, and insurtechs on technology strategy, operating model d
 The site publishes original analysis on insurance strategy, technology, and operations. 40+ articles across five topic areas, including multi-part series on AI liability pricing and MGA economics.
 
 ### AI Liability Series
-A four-part series tracking how the insurance industry is building coverage for AI risks without historical loss data. The AI Liability Score at [score.breezyrisk.com](https://score.breezyrisk.com) implements the measurement framework these articles describe:
+A series tracking how the insurance industry is building coverage for AI risks without historical loss data. The AI Liability Score at [score.breezyrisk.com](https://score.breezyrisk.com) implements the measurement framework these articles describe:
 - [Insuring AI Liability Without Measuring the Risks](https://breezyrisk.com/insights/ai-liability-measurement-gap/) — The first cohort of AI liability writers is live. The measurement infrastructure underneath them is not.
 - [AI Liability: The Insurance Arrived Before the Loss Model](https://breezyrisk.com/insights/ai-liability-arrived-before-the-loss-model/) — Three approaches are emerging to price AI liability without historical loss data.
 - [Four Ways to Price AI Risk](https://breezyrisk.com/insights/four-ways-to-price-ai-risk/) — Four distinct pricing approaches: certification, monitoring, governance, and loss data. Each generates useful evidence. None generates enough.
 - [The AI Claims Already on Your Book](https://breezyrisk.com/insights/ai-claims-already-on-your-book/) — The exposure carriers already carry in professional liability, E&O, D&O, EPL, and cyber is the one nobody has priced.
+- [Scoring AI Liability Risk](https://breezyrisk.com/insights/ai-liability-risk-score/) — A scoring prototype across 600+ US-listed companies, built from 27 public data sources to measure the gap between AI exposure and governance.
+- [What 606 AI Liability Scores Reveal](https://breezyrisk.com/insights/what-ai-liability-scores-reveal/) — Governance, not industry classification, is the strongest differentiator for AI liability underwriting.
 
 ### MGA Economics Series
 A five-part series on MGA market structure, economics, and consolidation:
