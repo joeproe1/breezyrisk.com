@@ -30,6 +30,7 @@ A series tracking how the insurance industry is building coverage for AI risks w
 - [Four Ways to Price AI Risk](https://breezyrisk.com/insights/four-ways-to-price-ai-risk/) — Four distinct pricing approaches: certification, monitoring, governance, and loss data. Each generates useful evidence. None generates enough.
 - [The AI Claims Already on Your Book](https://breezyrisk.com/insights/ai-claims-already-on-your-book/) — The exposure carriers already carry in professional liability, E&O, D&O, EPL, and cyber is the one nobody has priced.
 - [Scoring AI Liability Risk](https://breezyrisk.com/insights/ai-liability-risk-score/) — A scoring prototype across over 1,000 US-listed companies, built from 27 public data sources to measure the gap between AI exposure and governance.
+- [Fifty Thousand Policies and One Question](https://breezyrisk.com/insights/fifty-thousand-policies-and-one-question/) — Why insurers need to measure AI exposure across their existing book, not just underwrite it one account at a time.
 
 ### MGA Economics Series
 A five-part series on MGA market structure, economics, and consolidation:
@@ -81,6 +82,7 @@ Joerg Proeve has spent his career on both sides of the insurance operating model
 ## Links
 
 - [Home](https://breezyrisk.com/)
+- [AI Liability](https://breezyrisk.com/ai-liability/) — Topic hub: the Score, the blog series, and published work in one place.
 - [AI Liability Score](https://score.breezyrisk.com/)
 - [Insights](https://breezyrisk.com/insights/)
 - [About](https://breezyrisk.com/about/)
