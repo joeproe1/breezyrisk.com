@@ -69,6 +69,7 @@ image: /assets/images/joerg-portrait.jpg
 .about-hero .subtitle { color: rgba(255,255,255,0.6); }
 .about-section { padding-top: 56px; padding-bottom: 120px; }
 .bio-content { max-width: 800px; margin: 0 auto; }
+.bio-portrait { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; float: left; margin: 4px 28px 16px 0; box-shadow: 0 4px 16px rgba(10,37,64,0.12); border: 3px solid rgba(0,212,170,0.2); }
 .about-cta { background: #0A2540; padding: 40px 40px; border-radius: 12px; text-align: center; margin: 60px auto 0; max-width: 880px; }
 .about-cta h2 { font-size: 30px; color: #FFFFFF; margin-bottom: 12px; max-width: 780px; margin-left: auto; margin-right: auto; }
 .about-section .about-cta p { font-size: 16px; color: rgba(255,255,255,0.85); margin-bottom: 20px; line-height: 1.6; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -91,6 +92,7 @@ image: /assets/images/joerg-portrait.jpg
     .about-cta h2 { font-size: 28px; }
     .cta-buttons { flex-direction: column; align-items: stretch; }
     .cta-buttons a { width: 100%; text-align: center; }
+    .bio-portrait { float: none; display: block; margin: 0 auto 24px; }
 }
 @media (max-width: 768px) {
     .about-section h1 { font-size: 32px; }
@@ -109,6 +111,8 @@ image: /assets/images/joerg-portrait.jpg
 <section class="about-section">
     <div class="container">
         <div class="bio-content">
+
+            <img src="{{ '/assets/images/joerg-portrait.jpg' | relative_url }}" alt="Joerg Proeve" class="bio-portrait">
 
             <p>Insurance strategist spanning carriers, MGAs, and startups across the US, London, and Continental Europe. Led corporate strategy and post-merger integration at Chubb. Designed technology portfolio governance at CNA. Co-founded a parametric catastrophe MGA and built US operations for a cyber MGA later acquired by Zurich. Background in engineering and cybersecurity — Master's from Karlsruhe Institute of Technology, MBA from London Business School.</p>
 
