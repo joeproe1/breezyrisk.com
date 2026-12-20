@@ -69,7 +69,8 @@ image: /assets/images/joerg-portrait.jpg
 .about-hero .subtitle { color: rgba(255,255,255,0.6); }
 .about-section { padding-top: 56px; padding-bottom: 120px; }
 .bio-content { max-width: 800px; margin: 0 auto; }
-.bio-portrait { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; float: left; margin: 4px 28px 16px 0; box-shadow: 0 4px 16px rgba(10,37,64,0.12); border: 3px solid rgba(0,212,170,0.2); }
+.bio-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; max-width: 960px; margin: 0 auto 48px; }
+.bio-portrait { width: 100%; border-radius: 12px; object-fit: cover; box-shadow: 0 8px 24px rgba(10,37,64,0.12); border: 3px solid rgba(0,212,170,0.15); }
 .about-cta { background: #0A2540; padding: 40px 40px; border-radius: 12px; text-align: center; margin: 60px auto 0; max-width: 880px; }
 .about-cta h2 { font-size: 30px; color: #FFFFFF; margin-bottom: 12px; max-width: 780px; margin-left: auto; margin-right: auto; }
 .about-section .about-cta p { font-size: 16px; color: rgba(255,255,255,0.85); margin-bottom: 20px; line-height: 1.6; max-width: 640px; margin-left: auto; margin-right: auto; }
@@ -92,7 +93,7 @@ image: /assets/images/joerg-portrait.jpg
     .about-cta h2 { font-size: 28px; }
     .cta-buttons { flex-direction: column; align-items: stretch; }
     .cta-buttons a { width: 100%; text-align: center; }
-    .bio-portrait { float: none; display: block; margin: 0 auto 24px; }
+    .bio-layout { grid-template-columns: 1fr; max-width: 480px; }
 }
 @media (max-width: 768px) {
     .about-section h1 { font-size: 32px; }
@@ -104,18 +105,20 @@ image: /assets/images/joerg-portrait.jpg
 <section class="about-hero">
     <div class="container">
         <h1>About Joerg Proeve</h1>
-        <p class="subtitle">From Chubb corporate strategy to building MGAs to advising on AI liability.</p>
+        <p class="subtitle">Insurance operator and strategist. Carriers, MGAs, and startups across the US and Europe.</p>
     </div>
 </section>
 
 <section class="about-section">
     <div class="container">
-        <div class="bio-content">
-
+        <div class="bio-layout">
             <img src="{{ '/assets/images/joerg-portrait.jpg' | relative_url }}" alt="Joerg Proeve" class="bio-portrait">
+            <div class="bio-text-col">
+                <p>Led corporate strategy and post-merger integration workstreams at Chubb, designed technology portfolio governance at CNA, co-founded a parametric catastrophe MGA, and built the US operations for a cyber MGA (later acquired by Zurich). Background in engineering and cybersecurity. MBA from London Business School and Master's from Karlsruhe Institute of Technology.</p>
+            </div>
+        </div>
 
-            <p>Insurance strategist spanning carriers, MGAs, and startups across the US, London, and Continental Europe. Led corporate strategy and post-merger integration at Chubb. Designed technology portfolio governance at CNA. Co-founded a parametric catastrophe MGA and built US operations for a cyber MGA later acquired by Zurich. Background in engineering and cybersecurity — Master's from Karlsruhe Institute of Technology, MBA from London Business School.</p>
-
+        <div class="bio-content">
             <h2>What I Work On Now</h2>
             <p>I advise carriers, startups, and investors on <a href="{{ '/ai-liability/' | relative_url }}">AI liability insurance</a>, a market forming in real time. I built the <a href="https://score.breezyrisk.com" target="_blank" rel="noopener">AI Liability Score</a> to measure AI liability exposure across 600+ publicly traded US companies. I help investors evaluate insurance deals from an operator's perspective. And I work with carriers and MGAs on technology strategy, governance, and operating model design. I write about these topics in <a href="https://www.insurancethoughtleadership.com/ai-machine-learning/race-ai-claims-data" target="_blank" rel="noopener">Insurance Thought Leadership</a> and <a href="https://www.americanbanker.com/opinion/your-banks-cyber-insurance-policies-are-a-minefield-of-uncertainty" target="_blank" rel="noopener">American Banker</a>, and spoke on applied AI at <a href="https://www.tccp.org/centralpainnovate2026/" target="_blank" rel="noopener">CentralPA Innovate!</a> in Harrisburg.</p>
 
