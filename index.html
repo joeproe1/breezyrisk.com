@@ -42,21 +42,18 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
 
       <div class="hero-visual">
         <svg class="hero-diagram" viewBox="-45 0 510 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Breezy Risk Advisors focus areas: AI Liability, Investor Advisory, Carrier and MGA Strategy">
-          <defs>
-            <style>
-              @keyframes ring-rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-              @keyframes ring-rotate-rev { from { transform: rotate(0deg); } to { transform: rotate(-360deg); } }
-              .ring-spin { animation: ring-rotate 30s linear infinite; transform-origin: 210px 210px; }
-              .ring-spin-rev { animation: ring-rotate-rev 45s linear infinite; transform-origin: 210px 210px; }
-            </style>
-          </defs>
-
           <!-- Concentric rings -->
           <circle cx="210" cy="210" r="40" fill="none" stroke="rgba(0,212,170,0.25)" stroke-width="1.5"/>
           <circle cx="210" cy="210" r="80" fill="none" stroke="rgba(0,212,170,0.18)" stroke-width="1.5"/>
           <circle cx="210" cy="210" r="120" fill="none" stroke="rgba(0,212,170,0.12)" stroke-width="1.5"/>
-          <circle cx="210" cy="210" r="160" fill="none" stroke="rgba(0,212,170,0.08)" stroke-width="1.5" stroke-dasharray="6,4" class="ring-spin"/>
-          <circle cx="210" cy="210" r="195" fill="none" stroke="rgba(0,212,170,0.05)" stroke-width="1" stroke-dasharray="4,6" class="ring-spin-rev"/>
+          <g>
+            <circle cx="210" cy="210" r="160" fill="none" stroke="rgba(0,212,170,0.08)" stroke-width="1.5" stroke-dasharray="6,4"/>
+            <animateTransform attributeName="transform" type="rotate" from="0 210 210" to="360 210 210" dur="30s" repeatCount="indefinite"/>
+          </g>
+          <g>
+            <circle cx="210" cy="210" r="195" fill="none" stroke="rgba(0,212,170,0.05)" stroke-width="1" stroke-dasharray="4,6"/>
+            <animateTransform attributeName="transform" type="rotate" from="0 210 210" to="-360 210 210" dur="45s" repeatCount="indefinite"/>
+          </g>
 
           <!-- AI LIABILITY (top) -->
           <line x1="210" y1="210" x2="210" y2="30" stroke="rgba(0,212,170,0.12)" stroke-width="1"/>
