@@ -41,7 +41,7 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
       </div>
 
       <div class="hero-visual">
-        <svg class="hero-diagram" viewBox="-45 0 510 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Breezy Risk Advisors focus areas: AI Liability, Investor Advisory, Carrier and MGA Strategy">
+        <svg class="hero-diagram" viewBox="-45 40 510 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Breezy Risk Advisors focus areas: AI Liability, Investor Advisory, Carrier and MGA Strategy">
           <defs>
             <!-- Subtle glow for rings -->
             <filter id="ringGlow" x="-50%" y="-50%" width="200%" height="200%">
@@ -54,7 +54,7 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
             </filter>
             <!-- Small glow for endpoint dots -->
             <filter id="dotGlow" x="-150%" y="-150%" width="400%" height="400%">
-              <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+              <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"/>
               <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
             </filter>
             <!-- Center radial wash -->
@@ -64,17 +64,17 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
               <stop offset="100%" stop-color="#00D4AA" stop-opacity="0"/>
             </radialGradient>
             <!-- Spoke gradients: bright at center, fading outward -->
-            <linearGradient id="spokeTop" x1="210" y1="210" x2="210" y2="30" gradientUnits="userSpaceOnUse">
+            <linearGradient id="spokeBottom" x1="210" y1="210" x2="210" y2="400" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.4"/>
-              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.12"/>
             </linearGradient>
-            <linearGradient id="spokeLR" x1="210" y1="210" x2="366" y2="300" gradientUnits="userSpaceOnUse">
+            <linearGradient id="spokeUR" x1="210" y1="210" x2="375" y2="115" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.4"/>
-              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.12"/>
             </linearGradient>
-            <linearGradient id="spokeLL" x1="210" y1="210" x2="54" y2="300" gradientUnits="userSpaceOnUse">
+            <linearGradient id="spokeUL" x1="210" y1="210" x2="46" y2="115" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#00D4AA" stop-opacity="0.4"/>
-              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#00D4AA" stop-opacity="0.12"/>
             </linearGradient>
           </defs>
 
@@ -99,21 +99,21 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
           </g>
 
           <!-- Spokes with gradient fade -->
-          <line x1="210" y1="210" x2="210" y2="30" stroke="url(#spokeTop)" stroke-width="1"/>
-          <line x1="210" y1="210" x2="366" y2="300" stroke="url(#spokeLR)" stroke-width="1"/>
-          <line x1="210" y1="210" x2="54" y2="300" stroke="url(#spokeLL)" stroke-width="1"/>
+          <line x1="210" y1="210" x2="210" y2="400" stroke="url(#spokeBottom)" stroke-width="1"/>
+          <line x1="210" y1="210" x2="375" y2="115" stroke="url(#spokeUR)" stroke-width="1"/>
+          <line x1="210" y1="210" x2="46" y2="115" stroke="url(#spokeUL)" stroke-width="1"/>
 
           <!-- Endpoint dots at spoke tips -->
-          <circle cx="210" cy="30" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
-          <circle cx="366" cy="300" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
-          <circle cx="54" cy="300" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
+          <circle cx="210" cy="400" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
+          <circle cx="375" cy="115" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
+          <circle cx="46" cy="115" r="2.5" fill="#00D4AA" opacity="0.5" filter="url(#dotGlow)"/>
 
-          <!-- AI LIABILITY (top) -->
-          <text x="210" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em">AI LIABILITY</text>
-          <!-- INVESTOR ADVISORY (lower right) -->
-          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="386" y="306">INVESTOR</tspan><tspan x="386" dy="14">ADVISORY</tspan></text>
-          <!-- CARRIER & MGA (lower left) -->
-          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="34" y="306">CARRIER</tspan><tspan x="34" dy="14">&amp; MGA</tspan></text>
+          <!-- CARRIER & MGA (upper left) -->
+          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="26" y="96">CARRIER</tspan><tspan x="26" dy="14">&amp; MGA</tspan></text>
+          <!-- INVESTOR ADVISORY (upper right) -->
+          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="395" y="96">INVESTOR</tspan><tspan x="395" dy="14">ADVISORY</tspan></text>
+          <!-- AI LIABILITY (bottom) -->
+          <text x="210" y="420" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em">AI LIABILITY</text>
 
           <!-- Center: glow halo + solid dot + breathing ring -->
           <circle cx="210" cy="210" r="18" fill="#00D4AA" opacity="0.15" filter="url(#centerGlow)">
