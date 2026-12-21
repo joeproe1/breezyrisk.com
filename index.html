@@ -41,7 +41,7 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
       </div>
 
       <div class="hero-visual">
-        <svg class="hero-diagram" viewBox="-45 40 510 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Breezy Risk Advisors focus areas: AI Liability, Investor Advisory, Carrier and MGA Strategy">
+        <svg class="hero-diagram" viewBox="-20 5 460 435" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Breezy Risk Advisors focus areas: AI Liability, Investor Advisory, Carrier and MGA Strategy">
           <defs>
             <!-- Subtle glow for rings -->
             <filter id="ringGlow" x="-50%" y="-50%" width="200%" height="200%">
@@ -82,9 +82,12 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
           <circle cx="210" cy="210" r="120" fill="url(#centerWash)"/>
 
           <!-- Concentric rings: glow layer behind, crisp layer on top -->
-          <!-- Inner ring (solid) -->
-          <circle cx="210" cy="210" r="60" fill="none" stroke="rgba(0,212,170,0.2)" stroke-width="2" filter="url(#ringGlow)"/>
-          <circle cx="210" cy="210" r="60" fill="none" stroke="rgba(0,212,170,0.3)" stroke-width="1"/>
+          <!-- Inner ring (animated counter-clockwise) -->
+          <g>
+            <circle cx="210" cy="210" r="60" fill="none" stroke="rgba(0,212,170,0.2)" stroke-width="2" stroke-dasharray="10,8" filter="url(#ringGlow)"/>
+            <circle cx="210" cy="210" r="60" fill="none" stroke="rgba(0,212,170,0.3)" stroke-width="1" stroke-dasharray="10,8"/>
+            <animateTransform attributeName="transform" type="rotate" from="0 210 210" to="-360 210 210" dur="20s" repeatCount="indefinite"/>
+          </g>
           <!-- Middle ring (animated clockwise) -->
           <g>
             <circle cx="210" cy="210" r="130" fill="none" stroke="rgba(0,212,170,0.18)" stroke-width="2" stroke-dasharray="14,10" filter="url(#ringGlow)"/>
@@ -110,10 +113,10 @@ description: "Insurance strategy, technology, and operations advisory. Carrier t
 
           <!-- CARRIER & MGA (upper left) -->
           <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="26" y="96">CARRIER</tspan><tspan x="26" dy="14">&amp; MGA</tspan></text>
-          <!-- INVESTOR ADVISORY (upper right) -->
-          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="395" y="96">INVESTOR</tspan><tspan x="395" dy="14">ADVISORY</tspan></text>
-          <!-- AI LIABILITY (bottom) -->
-          <text x="210" y="420" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em">AI LIABILITY</text>
+          <!-- AI LIABILITY (upper right) -->
+          <text x="395" y="104" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em">AI LIABILITY</text>
+          <!-- INVESTOR ADVISORY (bottom) -->
+          <text text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="700" fill="rgba(0,212,170,0.9)" letter-spacing="0.1em"><tspan x="210" y="414">INVESTOR</tspan><tspan x="210" dy="14">ADVISORY</tspan></text>
 
           <!-- Center: glow halo + solid dot + breathing ring -->
           <circle cx="210" cy="210" r="18" fill="#00D4AA" opacity="0.15" filter="url(#centerGlow)">
