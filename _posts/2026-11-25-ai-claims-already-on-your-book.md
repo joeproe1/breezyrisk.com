@@ -13,6 +13,10 @@ image: /assets/images/Blog-AI-Claims-Already-On-Your-Book.webp
 image_alt: "AI claims flowing through existing insurance policy lines"
 ---
 
+<div style="background: #F0F7FF; border-left: 3px solid #3B82F6; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 24px; font-size: 14px; color: #1E3A5F; line-height: 1.6;">
+<strong>Methodology updated, December 2026.</strong> The AI Liability Score now uses three dimensions — Exposure, Preparedness, and Track Record — replacing the five-dimension framework previewed below. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
+</div>
+
 Many casualty carriers have been filing AI-related exclusions this year: block what you can't measure. That response makes sense if AI liability is a brand new product category. It makes less sense if the exposure is already on your book.
 
 A lawyer uses an AI research tool and submits a brief with fabricated citations -- that's a legal malpractice claim. A health insurer's algorithm denies coverage at scale and triggers an AG investigation -- that lands as an E&O and regulatory loss. An employer's AI screening tool rejects hundreds of candidates based on factors it was never told to consider -- the employment discrimination complaint goes into the EPL book.

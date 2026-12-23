@@ -13,6 +13,10 @@ image: /assets/images/Blog-AI-Liability-607-Scores.webp
 image_alt: "AI Liability Score data findings across 600+ companies"
 ---
 
+<div style="background: #F0F7FF; border-left: 3px solid #3B82F6; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 24px; font-size: 14px; color: #1E3A5F; line-height: 1.6;">
+<strong>Methodology updated, December 2026.</strong> The AI Liability Score now uses three dimensions — Exposure, Preparedness, and Track Record. The findings below remain directionally valid; governance remains the strongest within-industry differentiator. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
+</div>
+
 The AI Liability Score covers more than 600 US-listed companies, scored on five dimensions of AI liability exposure from 27 public data sources. The [previous article](/insights/ai-liability-risk-score/) walked through how the scoring works. This one looks at what the data shows. Individual scorecards are at [score.breezyrisk.com](https://score.breezyrisk.com).
 
 The industry a company operates in determines a floor. What the company does about AI governance determines where it actually lands. Two companies in the same SIC code, with comparable AI deployment and regulatory surface, can sit 50 points apart on the composite score. The separation comes almost entirely from governance -- whether the company has board-level AI oversight, published frameworks, and dedicated risk committees, or nothing visible in its public filings. For carriers writing casualty and D&O, that makes governance the highest-leverage underwriting variable on the application. It's also the one most applications don't ask about.
