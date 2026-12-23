@@ -14,7 +14,7 @@ image_alt: "AI Liability Score data findings across 600+ companies"
 ---
 
 <div style="background: #F0F7FF; border-left: 3px solid #3B82F6; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 24px; font-size: 14px; color: #1E3A5F; line-height: 1.6;">
-<strong>Methodology updated, December 2026.</strong> The AI Liability Score now uses three dimensions — Exposure, Preparedness, and Track Record. The findings below remain directionally valid; governance remains the strongest within-industry differentiator. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
+<strong>Methodology updated, December 2026.</strong> Following feedback from carriers and brokers, I simplified the AI Liability Score to three dimensions — Exposure, Preparedness, and Track Record. The findings below remain directionally valid; governance remains the strongest within-industry differentiator. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
 </div>
 
 The AI Liability Score covers more than 600 US-listed companies, scored on five dimensions of AI liability exposure from 27 public data sources. The [previous article](/insights/ai-liability-risk-score/) walked through how the scoring works. This one looks at what the data shows. Individual scorecards are at [score.breezyrisk.com](https://score.breezyrisk.com).

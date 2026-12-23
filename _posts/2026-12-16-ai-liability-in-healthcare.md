@@ -14,7 +14,7 @@ image_alt: "AI liability risk across healthcare segments"
 ---
 
 <div style="background: #F0F7FF; border-left: 3px solid #3B82F6; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 24px; font-size: 14px; color: #1E3A5F; line-height: 1.6;">
-<strong>Methodology updated, December 2026.</strong> The AI Liability Score now uses three dimensions — Exposure, Preparedness, and Track Record. Healthcare findings below remain directionally valid; specific score values may differ under the current model. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
+<strong>Methodology updated, December 2026.</strong> Following feedback from carriers and brokers, I simplified the AI Liability Score to three dimensions — Exposure, Preparedness, and Track Record. Healthcare findings below remain directionally valid; specific score values may differ under the current model. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
 </div>
 
 Healthcare companies are deploying AI in decisions that affect patient treatment, insurance coverage, and clinical operations. For an underwriter, the question is where in healthcare the liability exposure actually sits -- because "healthcare" covers everything from managed care companies using algorithms to adjudicate claims to medical device manufacturers embedding AI in diagnostic products.
