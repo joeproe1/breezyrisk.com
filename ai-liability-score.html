@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "AI Liability Score"
-description: "AI liability risk scoring for 1,000+ publicly traded US companies. Five dimensions of exposure measured from public data."
+description: "AI liability risk scoring for 1,000+ publicly traded US companies. Three dimensions of exposure measured from public data."
 permalink: /ai-liability-score/
 image: /assets/images/Blog-AI-Liability-Risk-Score.webp
 ---
@@ -183,7 +183,7 @@ image: /assets/images/Blog-AI-Liability-Risk-Score.webp
 <section class="score-hero">
     <div class="container">
         <h1>AI Liability Score</h1>
-        <p class="subtitle">Measuring AI liability exposure across 1,000+ publicly traded US companies — one composite score built on five&nbsp;dimensions.</p>
+        <p class="subtitle">Measuring AI liability exposure across 1,000+ publicly traded US companies — one composite score built on three&nbsp;dimensions.</p>
         <a href="https://score.breezyrisk.com" target="_blank" rel="noopener" class="btn btn-accent">Explore the Score &rarr;</a>
     </div>
 </section>
@@ -193,11 +193,9 @@ image: /assets/images/Blog-AI-Liability-Risk-Score.webp
         <div class="score-measures-inner">
             <h2>What It Measures</h2>
             <ul class="dimension-list">
-                <li><strong>Decision Impact</strong> — AI influence on consequential outcomes: hiring, lending, diagnosis, pricing</li>
-                <li><strong>Regulatory Surface</strong> — Exposure to AI-specific regulation across jurisdictions (state laws, sector rules)</li>
-                <li><strong>Governance Gap</strong> — Distance between AI deployment scale and disclosed governance</li>
-                <li><strong>Loss History</strong> — Prior litigation, enforcement actions, and settlements involving AI systems</li>
-                <li><strong>Disclosure Posture</strong> — Quality and completeness of AI risk disclosure in public filings</li>
+                <li><strong>Exposure</strong> — How exposed is this company to AI liability? Industry classification, deployment scale, and regulatory environment</li>
+                <li><strong>Preparedness</strong> — How prepared is this company for AI-related claims? Governance maturity and disclosure quality relative to exposure</li>
+                <li><strong>Track Record</strong> — What has already happened? Litigation, enforcement actions, incidents, and documented harms</li>
             </ul>
         </div>
     </div>
@@ -222,58 +220,58 @@ image: /assets/images/Blog-AI-Liability-Risk-Score.webp
                     </linearGradient>
                   </defs>
 
-                  <!-- Gridlines -->
-                  <line x1="178.9" y1="36" x2="178.9" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
-                  <line x1="225.6" y1="36" x2="225.6" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
-                  <line x1="272.6" y1="36" x2="272.6" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
-                  <line x1="319.5" y1="36" x2="319.5" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
-                  <line x1="366.4" y1="36" x2="366.4" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
+                  <!-- Gridlines (scale: x = 132 + (score-20)*4.3) -->
+                  <line x1="175.0" y1="36" x2="175.0" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
+                  <line x1="218.0" y1="36" x2="218.0" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
+                  <line x1="261.0" y1="36" x2="261.0" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
+                  <line x1="304.0" y1="36" x2="304.0" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
+                  <line x1="347.0" y1="36" x2="347.0" y2="272" stroke="rgba(10,37,64,0.08)" stroke-width="1"/>
 
-                  <!-- Mean line -->
-                  <line x1="234.3" y1="36" x2="234.3" y2="272" stroke="rgba(10,37,64,0.25)" stroke-width="1" stroke-dasharray="4,4"/>
-                  <text x="238" y="40" text-anchor="start" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9" fill="#5A7184">mean</text>
+                  <!-- Mean line (36.7) -->
+                  <line x1="203.8" y1="36" x2="203.8" y2="272" stroke="rgba(10,37,64,0.25)" stroke-width="1" stroke-dasharray="4,4"/>
+                  <text x="207.5" y="40" text-anchor="start" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9" fill="#5A7184">mean</text>
 
-                  <!-- Financial Services: mean 49.4 | range 28.6–72.0 -->
+                  <!-- Financial Services: mean 43.3 | range 23.4–74.1 -->
                   <text x="128" y="63" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Financial Services</text>
-                  <rect x="172.4" y="54" width="203.5" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="269.9" cy="59" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <rect x="146.6" y="54" width="218.0" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="232.2" cy="59" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Healthcare: mean 47.7 | range 27.4–68.2 -->
+                  <!-- Healthcare: mean 43.7 | range 21.3–67.0 -->
                   <text x="128" y="97" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Healthcare</text>
-                  <rect x="166.7" y="88" width="191.4" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="261.9" cy="93" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <rect x="137.6" y="88" width="196.5" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="233.9" cy="93" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Professional Services: mean 41.9 | range 26.0–58.6 -->
+                  <!-- Professional Services: mean 37.9 | range 21.2–57.0 -->
                   <text x="128" y="131" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Prof. Services</text>
-                  <rect x="160.1" y="122" width="153.0" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="234.8" cy="127" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <rect x="137.2" y="122" width="153.9" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="209.0" cy="127" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Transportation: mean 38.3 | range 30.2–50.6 -->
+                  <!-- Transportation: mean 32.5 | range 25.6–56.9 -->
                   <text x="128" y="165" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Transportation</text>
-                  <rect x="179.9" y="156" width="95.6" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="217.8" cy="161" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <rect x="156.1" y="156" width="134.6" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="185.8" cy="161" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Retail: mean 37.5 | range 31.6–45.3 -->
+                  <!-- Retail: mean 31.5 | range 22.8–49.7 -->
                   <text x="128" y="199" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Retail</text>
-                  <rect x="186.5" y="190" width="64.0" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="214.1" cy="195" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <rect x="144.0" y="190" width="115.7" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="181.5" cy="195" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Utilities: mean 34.1 | range 29.2–41.9 -->
-                  <text x="128" y="233" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Utilities</text>
-                  <rect x="175.2" y="224" width="59.6" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="198.2" cy="229" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <!-- Manufacturing: mean 29.5 | range 21.6–44.8 -->
+                  <text x="128" y="233" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Manufacturing</text>
+                  <rect x="138.9" y="224" width="99.7" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="172.9" cy="229" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
-                  <!-- Manufacturing: mean 33.5 | range 24.4–47.8 -->
-                  <text x="128" y="267" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Manufacturing</text>
-                  <rect x="152.6" y="258" width="109.8" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
-                  <circle cx="195.3" cy="263" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
+                  <!-- Utilities: mean 27.3 | range 22.2–39.0 -->
+                  <text x="128" y="267" text-anchor="end" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#0A2540">Utilities</text>
+                  <rect x="141.5" y="258" width="72.2" height="10" rx="5" fill="url(#rangeGrad)" opacity="0.9"/>
+                  <circle cx="163.4" cy="263" r="4" fill="#fff" stroke="#0A2540" stroke-width="1.5"/>
 
                   <!-- X-axis labels -->
-                  <text x="178.9" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">30</text>
-                  <text x="225.6" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">40</text>
-                  <text x="272.6" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">50</text>
-                  <text x="319.5" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">60</text>
-                  <text x="366.4" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">70</text>
+                  <text x="175.0" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">30</text>
+                  <text x="218.0" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">40</text>
+                  <text x="261.0" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">50</text>
+                  <text x="304.0" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">60</text>
+                  <text x="347.0" y="296" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="9.5" fill="#5A7184">70</text>
                 </svg>
                 <p style="font-size: 12px; color: #5A7184; margin: 8px 0 0; text-align: center;">Sample of 7 of 15 scored industries. <a href="https://score.breezyrisk.com" style="color: #00D4AA; text-decoration: none; font-weight: 600;">Explore all &rarr;</a></p>
             </div>
