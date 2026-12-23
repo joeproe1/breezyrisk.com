@@ -1,6 +1,6 @@
 ---
 layout: post
-published: true
+published: false
 title: "What Carriers Told Me About Scoring AI Risk"
 description: "After showing the AI Liability Score to carriers and brokers, I restructured it around the three questions underwriters actually ask: how exposed, how prepared, what's happened."
 date: 2026-12-23
