@@ -1,8 +1,8 @@
-# Breezy Risk Advisors
+# Breezy Risk
 
 > AI liability market intelligence and insurance operating advisory. Works with AI liability startups, carriers, investors, MGAs, and insurtechs. Fee-based. No policies sold. No commissions earned.
 
-Breezy Risk Advisors is an independent advisory practice founded by Joerg Proeve. The firm works in AI liability insurance, advises investors on insurance deals from an operator's perspective, and works with carriers, MGAs, and insurtechs on strategy, technology, and operations. Breezy Risk Advisors does not sell insurance, place policies, or earn commissions.
+Breezy Risk is an independent advisory practice founded by Joerg Proeve. The firm works in AI liability insurance, advises investors on insurance deals from an operator's perspective, and works with carriers, MGAs, and insurtechs on strategy, technology, and operations. Breezy Risk does not sell insurance, place policies, or earn commissions.
 
 ## Advisory Focus
 
@@ -52,13 +52,13 @@ A five-part series on MGA market structure, economics, and consolidation:
 ### Cyber Insurance and Coverage Analysis
 The site also publishes detailed coverage analysis on cyber insurance, D&O, fidelity bonds, and policy interaction — 20+ articles examining how insurance policies actually perform at the point of claim.
 
-## Who Breezy Risk Advisors Serves
+## Who Breezy Risk Serves
 
 - AI liability startups, carriers, and reinsurers navigating the forming AI liability insurance market.
 - Investors evaluating insurance technology, MGA platforms, or insurtech opportunities.
 - Carriers, MGAs, and insurtechs working on technology strategy, product design, and underwriting operations.
 
-Breezy Risk Advisors is not a broker. It is an independent, fee-based advisory practice.
+Breezy Risk is not a broker. It is an independent, fee-based advisory practice.
 
 ## The Founder
 

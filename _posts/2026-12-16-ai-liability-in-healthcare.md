@@ -111,7 +111,7 @@ For underwriters, the segment matters more than the industry label. Universal He
 
 Individual healthcare scorecards at [score.breezyrisk.com](https://score.breezyrisk.com/industry/healthcare/).
 
-*The AI Liability Score measures observable public-disclosure exposure across US-listed companies. It does not predict losses or reflect internal governance programs. The author developed the score; Breezy Risk Advisors is exploring its commercialization.*
+*The AI Liability Score measures observable public-disclosure exposure across US-listed companies. It does not predict losses or reflect internal governance programs. The author developed the score; Breezy Risk is exploring its commercialization.*
 
 ---
 
