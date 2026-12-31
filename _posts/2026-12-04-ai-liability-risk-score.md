@@ -2,7 +2,7 @@
 layout: post
 published: true
 title: "Scoring AI Liability Risk"
-description: "A scoring prototype across 600+ US-listed companies, built from 27 public data sources to measure the gap between AI exposure and governance."
+description: "The AI Liability Score measures AI liability exposure across 1,300+ US-listed companies from 28 public data sources. How the scoring framework works and what the initial findings show."
 date: 2026-12-04
 author: Joerg Proeve
 category: "AI & Emerging Risks"
@@ -10,11 +10,11 @@ tags: [ai-liability]
 read_time: "6 min read"
 permalink: /insights/ai-liability-risk-score/
 image: /assets/images/Blog-AI-Liability-Risk-Score.webp
-image_alt: "AI liability risk scoring across 600+ US-listed companies"
+image_alt: "AI liability risk scoring across 1,300+ US-listed companies"
 ---
 
 <div style="background: #F0F7FF; border-left: 3px solid #3B82F6; padding: 14px 18px; border-radius: 0 8px 8px 0; margin-bottom: 24px; font-size: 14px; color: #1E3A5F; line-height: 1.6;">
-<strong>Methodology updated, December 2026.</strong> Following feedback from carriers and brokers, I simplified the AI Liability Score to three dimensions — Exposure, Preparedness, and Track Record — replacing the five-dimension model described below. The restructure makes the score easier for underwriters to act on while preserving the underlying data sources and company universe. <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">Current methodology &rarr;</a>
+<strong>Updated, December 2026.</strong> The AI Liability Score now covers 1,300+ companies across 28 data sources and three dimensions — Exposure, Preparedness, and Track Record — replacing the five-dimension model and 600-company universe described below. The article describes the original prototype; the current methodology and all individual scorecards are at <a href="https://score.breezyrisk.com/methodology/" style="color: #2563EB; font-weight: 600;">score.breezyrisk.com</a>.
 </div>
 
 Over the past few months, I've been working through this question from different angles: can AI liability risk be measured from public data alone? My question was whether assembling signals from SEC filings, court records, enforcement databases, and state legislative data into a scoring framework would actually differentiate companies on the dimension that matters for underwriting -- AI exposure relative to governance.
